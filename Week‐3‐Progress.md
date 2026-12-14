@@ -1,0 +1,1 @@
+Implemented C++17 CRUD operations using libpqxx with transaction management (commit/rollback) and input validation.
