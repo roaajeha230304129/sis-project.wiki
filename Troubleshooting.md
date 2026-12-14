@@ -1,0 +1,1 @@
+Configured a custom Docker bridge network (sis-network) and named volume (sis-data) to ensure isolated inter-container communication and persistent PostgreSQL storage.
